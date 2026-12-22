@@ -16,13 +16,13 @@
 --ink:light-dark(#1E1B2E,#ECEAF5);--sub:light-dark(#5D5873,#A9A4BF);--line:light-dark(rgba(30,27,46,.10),rgba(236,234,245,.10));
 --acc:light-dark(#6E61C9,#B3A8FF);--accbg:light-dark(rgba(139,127,217,.16),rgba(179,168,255,.16));
 --study:light-dark(#3E7FBF,#8EC5F5);--work:light-dark(#C0703F,#F5B896);--health:light-dark(#3A9A75,#8FE0BF);--fin:light-dark(#9C7C1E,#F0D27A);--crea:light-dark(#B45A7E,#F2A9C4);
---err:light-dark(#B42318,#FF8A80);--r:22px;--blur:16px;--sat:120%;--edge:light-dark(rgba(255,255,255,.55),rgba(255,255,255,.06))}
+--err:light-dark(#B42318,#FF8A80);--r:22px;--b1:139 127 217;--b2:111 168 220;--b3:108 196 161;--b4:242 169 196;--blur:16px;--sat:120%;--edge:light-dark(rgba(255,255,255,.55),rgba(255,255,255,.06))}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 :root.noglass{--glass:var(--solid);--blur:0px}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%;margin:0}
-body{background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip;
-background-image:radial-gradient(40vmax 30vmax at 8% 10%,light-dark(rgba(139,127,217,.22),rgba(139,127,217,.14)),transparent 70%),radial-gradient(36vmax 28vmax at 92% 20%,light-dark(rgba(111,168,220,.20),rgba(111,168,220,.10)),transparent 70%),radial-gradient(40vmax 30vmax at 60% 100%,light-dark(rgba(108,196,161,.18),rgba(108,196,161,.08)),transparent 70%);background-attachment:fixed}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 var(--font,"Be Vietnam Pro",system-ui,sans-serif);overflow-x:clip;
+background-image:radial-gradient(40vmax 30vmax at 8% 10%,light-dark(rgb(var(--b1) / .22),rgb(var(--b1) / .14)),transparent 70%),radial-gradient(36vmax 28vmax at 92% 20%,light-dark(rgb(var(--b2) / .20),rgb(var(--b2) / .10)),transparent 70%),radial-gradient(40vmax 30vmax at 60% 100%,light-dark(rgb(var(--b3) / .18),rgb(var(--b3) / .08)),transparent 70%);background-attachment:fixed}
 button,input,select,textarea{font:inherit;color:inherit}
 button{cursor:pointer}
 :focus-visible{outline:2px solid var(--acc);outline-offset:2px}
@@ -158,7 +158,7 @@ body.al-on>*:not(#appLock){visibility:hidden!important}.alcard{width:min(360px,1
 .ttlist{max-height:46vh;overflow:auto;border:1px solid var(--line);border-radius:12px;margin:8px 0}.ttrow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:8px 10px;border-bottom:1px solid var(--line)}.ttrow:last-child{border-bottom:0}.ttrow input[type=text],.ttrow select{width:auto;min-width:0;flex:1 1 110px;padding:6px 8px;font-size:14px}.ttrow .ttname{flex:2 1 200px;font-weight:600}.ttp{display:inline-flex;align-items:center;gap:4px;font-size:14px}.ttp input{width:56px;padding:6px;font-size:14px}.ttchk input{width:20px;height:20px}
 .chip.cyc{color:#e85d75}
 </style>
-  <script type="module" crossorigin src="/assets/index-CIkcFK7h.js"></script>
+  <script type="module" crossorigin src="/assets/index-BDTtb19n.js"></script>
   <link rel="stylesheet" crossorigin href="/assets/index-DLE1Q17N.css">
 <link rel="manifest" href="/manifest.webmanifest"></head>
 <body>
@@ -342,13 +342,87 @@ table.tkb{width:100%;min-width:720px;border-collapse:separate;border-spacing:4px
 /* mức kính mờ */
 :root[data-glass=frost]{--glass:light-dark(rgba(255,255,255,.44),rgba(34,31,50,.50));--blur:28px;--sat:170%;--edge:light-dark(rgba(255,255,255,.75),rgba(255,255,255,.10))}
 :root[data-glass=deep]{--glass:light-dark(rgba(255,255,255,.30),rgba(34,31,50,.38));--blur:42px;--sat:190%;--edge:light-dark(rgba(255,255,255,.85),rgba(255,255,255,.14))}
-:root[data-glass=frost] body,:root[data-glass=deep] body{background-image:radial-gradient(44vmax 34vmax at 6% 8%,light-dark(rgba(139,127,217,.42),rgba(139,127,217,.30)),transparent 70%),radial-gradient(38vmax 30vmax at 94% 16%,light-dark(rgba(111,168,220,.38),rgba(111,168,220,.24)),transparent 70%),radial-gradient(42vmax 32vmax at 58% 104%,light-dark(rgba(108,196,161,.34),rgba(108,196,161,.20)),transparent 70%),radial-gradient(30vmax 24vmax at 30% 60%,light-dark(rgba(242,169,196,.30),rgba(242,169,196,.14)),transparent 70%)}
+:root[data-glass=frost] body,:root[data-glass=deep] body{background-image:radial-gradient(44vmax 34vmax at 6% 8%,light-dark(rgb(var(--b1) / .42),rgb(var(--b1) / .30)),transparent 70%),radial-gradient(38vmax 30vmax at 94% 16%,light-dark(rgb(var(--b2) / .38),rgb(var(--b2) / .24)),transparent 70%),radial-gradient(42vmax 32vmax at 58% 104%,light-dark(rgb(var(--b3) / .34),rgb(var(--b3) / .20)),transparent 70%),radial-gradient(30vmax 24vmax at 30% 60%,light-dark(rgb(var(--b4) / .30),rgb(var(--b4) / .14)),transparent 70%)}
 :root[data-glass] .card,:root[data-glass] #side,:root[data-glass] #top,:root[data-glass] #bottom{border-color:var(--edge)}
 :root[data-glass] .card{box-shadow:0 1px 0 var(--edge) inset,0 10px 30px light-dark(rgba(60,50,110,.10),rgba(0,0,0,.35))}
 :root.noglass{--sat:100%}
 :root.noglass .card,:root.noglass #side,:root.noglass #top,:root.noglass #bottom{border-color:var(--line)}
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){:root[data-glass]{--glass:light-dark(rgba(255,255,255,.86),rgba(30,28,42,.9))}}
 
+
+/* ===== Điện thoại: bố cục riêng, không phải bản máy tính thu nhỏ ===== */
+@media(max-width:760px){
+ body{font-size:16px}
+ #top{padding:8px 12px 8px 16px;gap:8px;min-height:56px}
+ #top h1{font-size:22px;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+ #btnQC{display:none}
+ #btnSearch{border:0;background:none}
+ #view{padding:12px 12px calc(96px + env(safe-area-inset-bottom,0px))}
+ .proto.devnote{display:none}
+ .proto{font-size:12.5px;margin-bottom:10px}
+ .card{padding:14px;border-radius:18px}
+ .card h2{font-size:17px;margin-bottom:8px}
+ .phases{gap:10px;grid-template-columns:minmax(0,1fr)!important}
+ .grid2{grid-template-columns:minmax(0,1fr)!important}
+ /* thanh chọn mục: một hàng, vuốt ngang */
+ .seg{display:flex;flex-wrap:nowrap;overflow-x:auto;max-width:100%;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+ .seg::-webkit-scrollbar{display:none}
+ .seg>button{flex-shrink:0;white-space:nowrap}
+ /* hàng nút: một hàng, vuốt ngang; nút chính đứng đầu */
+ .bar{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:8px;margin-bottom:12px;padding-bottom:2px}
+ .bar::-webkit-scrollbar{display:none}
+ .bar>*{flex-shrink:0}
+ .bar>.grow{flex:1 0 8px}
+ .bar>input,.bar>.seg{flex-shrink:1;min-width:0}
+ /* dòng việc: tên chiếm cả hàng, nhãn và nút xuống dưới */
+ .row:has(>.tt){flex-wrap:wrap;row-gap:4px;padding:11px 0}
+ .row:has(>.tt)>.tt{flex:1 1 calc(100% - 44px);min-width:0;font-size:16px}
+ .row:has(>.tt)>.tt~*:not(.tt){order:2}
+ .row:has(>.chk)>.tt~*:first-of-type{margin-left:40px}
+ .chk{flex-shrink:0}
+ /* hộp thoại thành tấm trượt từ dưới lên */
+ dialog{width:100%;max-width:100%;margin:auto 0 0;border-radius:22px 22px 0 0;max-height:92dvh;border-bottom:0}
+ dialog form{padding-bottom:calc(16px + env(safe-area-inset-bottom,0px))}
+ dialog .acts{position:sticky;bottom:0;background:var(--solid);padding-top:10px}
+ dialog[open]{animation:sheet .22s ease-out}
+ @keyframes sheet{from{transform:translateY(30px);opacity:.6}to{transform:none;opacity:1}}
+ /* lịch */
+ .cal-h{font-size:12px}
+ .agenda{margin-top:12px}
+ .agenda .row{align-items:flex-start}
+ .agenda .dot{flex-shrink:0;margin-top:8px;width:8px;height:8px;border-radius:50%}
+ /* thời khóa biểu theo ngày */
+ .tkbwrap.mhide>div:first-child{display:none}
+ .daypick{width:100%;justify-content:space-between;margin-bottom:10px}
+ .daypick button{flex:1 0 auto;position:relative}
+ .daypick i{font-style:normal;font-size:10px;margin-left:3px;background:var(--acc);color:light-dark(#fff,#16131f);border-radius:8px;padding:0 5px}
+ .cahead{font-size:13px;font-weight:600;color:var(--sub);margin:12px 0 6px;text-transform:none}
+ .tkbday .ev{padding:10px 12px;font-size:15px}
+ .tkbday .ev small{display:block;margin-top:2px}
+ .bar.calbar{flex-wrap:wrap;overflow:visible;row-gap:8px}
+ .calbar>#calLbl{order:-2;flex:1 1 auto;font-size:18px;white-space:nowrap}
+ .calbar>[data-cnav]{order:-1}
+ .calbar>.seg{order:1;flex:1 1 100%}
+ .calbar>.seg>button{flex:1 1 0}
+ .calbar>[data-newev]{display:none}
+ .plans>button,.abc>button{width:100%}
+ .month .day{min-height:50px}
+}
+
+
+/* ===== tùy chỉnh giao diện ===== */
+#view{zoom:var(--zoom,1)}
+body[data-route=books] #view,body[data-route=creative] #view{zoom:1}
+:root[data-bg=plain] body{background-image:none}
+:root[data-bg=dots] body{background-image:radial-gradient(circle,rgb(var(--b1) / .35) 1.3px,transparent 1.5px);background-size:22px 22px}
+:root[data-bg=grid] body{background-image:linear-gradient(rgb(var(--b2) / .16) 1px,transparent 1px),linear-gradient(90deg,rgb(var(--b2) / .16) 1px,transparent 1px);background-size:24px 24px}
+:root[data-bg=photo] body{background-image:linear-gradient(light-dark(rgba(255,255,255,.62),rgba(12,11,18,.66)),light-dark(rgba(255,255,255,.62),rgba(12,11,18,.66))),var(--bgimg);background-size:cover;background-position:center;background-attachment:fixed}
+.swatches{display:flex;flex-wrap:wrap;gap:8px}
+.sw{display:flex;flex-direction:column;align-items:center;gap:4px;width:74px;padding:6px 2px;border:2px solid transparent;border-radius:14px;background:none;font-size:12px;color:var(--sub);cursor:pointer;position:relative}
+.sw i{width:40px;height:40px;border-radius:50%;box-shadow:0 0 0 1px var(--line) inset}
+.sw[aria-pressed=true]{border-color:var(--acc);color:var(--ink);font-weight:600}
+.sw.custom input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%}
+.look .seg{margin-bottom:4px}
 </style>
 <dialog id="dlg"><form id="dlgForm" method="dialog"></form></dialog>
 <div id="toast" role="status"></div>
