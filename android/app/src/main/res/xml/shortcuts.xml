@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="bank_setup" android:enabled="true" android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/setup_short" android:shortcutLongLabel="@string/setup_long">
+        <intent android:action="android.intent.action.VIEW" android:data="esjbank://setup"
+            android:targetPackage="vn.esjusto0ori.app" android:targetClass="vn.esjusto0ori.app.SetupActivity" />
+    </shortcut>
+</shortcuts>

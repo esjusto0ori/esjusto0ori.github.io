@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="asset_statements" translatable="false">[{ \"relation\": [\"delegate_permission/common.handle_all_urls\"], \"target\": { \"namespace\": \"web\", \"site\": \"https://esjusto0ori.github.io\" } }]</string>
+    <string name="setup_short">Đọc thông báo NH</string>
+    <string name="setup_long">Cài đọc thông báo ngân hàng</string>
+</resources>

@@ -1,0 +1,43 @@
+name: android-apk
+on:
+  push:
+    paths: ['android/**', '.github/workflows/android.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '17' }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: '8.9' }
+      - name: Khóa ký app (nếu đã thêm vào Secrets)
+        env: { KS: '${{ secrets.ESJ_KEYSTORE }}' }
+        run: |
+          if [ -n "$KS" ]; then
+            echo "$KS" | base64 -d > "$RUNNER_TEMP/esj.jks"
+            echo "ESJ_KEYSTORE_FILE=$RUNNER_TEMP/esj.jks" >> "$GITHUB_ENV"; echo "SIGNED=khóa riêng" >> "$GITHUB_ENV"
+          else
+            echo "SIGNED=khóa thử (chưa thêm khóa riêng)" >> "$GITHUB_ENV"
+          fi
+      - name: Đóng gói APK
+        working-directory: android
+        env: { ESJ_KEY_PASS: '${{ secrets.ESJ_KEY_PASS }}', VCODE: '${{ github.run_number }}' }
+        run: gradle --no-daemon --stacktrace assembleRelease
+      - name: Kiểm tra quyền của APK (không được có INTERNET)
+        run: |
+          BT="$ANDROID_HOME/build-tools/$(ls $ANDROID_HOME/build-tools | sort -V | tail -1)"
+          "$BT/aapt" dump permissions android/app/build/outputs/apk/release/app-release.apk | tee perms.txt
+          "$BT/apksigner" verify --print-certs android/app/build/outputs/apk/release/app-release.apk | grep -i sha-256 || true
+          if grep -q "android.permission.INTERNET" perms.txt; then echo "::warning::APK có quyền INTERNET (từ thư viện)"; fi
+      - name: Đưa lên Releases
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          cp android/app/build/outputs/apk/release/app-release.apk esjusto0ori.apk
+          gh release delete apk-latest -y --cleanup-tag || true
+          gh release create apk-latest esjusto0ori.apk --latest \
+            --title "esjusto0ori cho Android (bản ${{ github.run_number }})" \
+            --notes "Ký bằng: ${SIGNED}. Cài: tải esjusto0ori.apk trên điện thoại → mở → cho phép cài. Chỉ để dùng riêng."

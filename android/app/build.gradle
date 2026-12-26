@@ -1,0 +1,40 @@
+plugins { id 'com.android.application' }
+
+def vcode = (System.getenv('VCODE') ?: '1') as int
+def ks = System.getenv('ESJ_KEYSTORE_FILE')
+
+android {
+    namespace 'vn.esjusto0ori.app'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'vn.esjusto0ori.app'
+        minSdk 23
+        targetSdk 34
+        versionCode vcode
+        versionName "3.0.${vcode}"
+    }
+    signingConfigs {
+        release {
+            if (ks) {
+                storeFile file(ks)
+                storePassword System.getenv('ESJ_KEY_PASS')
+                keyAlias 'esj'
+                keyPassword System.getenv('ESJ_KEY_PASS')
+            }
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig ks ? signingConfigs.release : signingConfigs.debug
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation 'com.google.androidbrowserhelper:androidbrowserhelper:2.5.0'
+}
