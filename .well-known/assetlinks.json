@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "vn.esjusto0ori.app",
+    "sha256_cert_fingerprints": ["7B:95:86:17:2C:A8:B5:E4:9E:4A:5F:9C:CE:02:46:9F:6D:78:13:BF:9D:D2:32:99:44:CD:10:7F:B1:78:1C:3B"]
+  }
+}]
