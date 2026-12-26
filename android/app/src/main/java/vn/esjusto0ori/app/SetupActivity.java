@@ -41,6 +41,9 @@ public class SetupActivity extends Activity {
         Button perm = button("1. Bật quyền \"Truy cập thông báo\""); col.addView(perm);
         perm.setOnClickListener(v -> startActivity(new Intent(Settings.ACTION_NOTIFICATION_LISTENER_SETTINGS)));
         col.addView(text("Trong danh sách hiện ra, bật \"esjusto0ori\" rồi quay lại đây.", 13, false));
+        col.addView(text("Nếu máy báo bị từ chối / \"Cài đặt bị hạn chế\": bấm nút dưới → góc trên bên phải bấm ⋮ → \"Cho phép cài đặt bị hạn chế\" → xác nhận → rồi bấm lại bước 1.", 13, false));
+        Button info = button("Mở thông tin ứng dụng (để cho phép cài đặt bị hạn chế)"); col.addView(info);
+        info.setOnClickListener(v -> startActivity(new Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.parse("package:" + getPackageName()))));
 
         Button np = button("2. Cho esjusto0ori hiện thông báo"); col.addView(np);
         np.setOnClickListener(v -> {
