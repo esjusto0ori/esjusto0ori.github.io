@@ -161,9 +161,9 @@ body.al-on>*:not(#appLock){visibility:hidden!important}.alcard{width:min(360px,1
 .ttlist{max-height:46vh;overflow:auto;border:1px solid var(--line);border-radius:12px;margin:8px 0}.ttrow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:8px 10px;border-bottom:1px solid var(--line)}.ttrow:last-child{border-bottom:0}.ttrow input[type=text],.ttrow select{width:auto;min-width:0;flex:1 1 110px;padding:6px 8px;font-size:14px}.ttrow .ttname{flex:2 1 200px;font-weight:600}.ttp{display:inline-flex;align-items:center;gap:4px;font-size:14px}.ttp input{width:56px;padding:6px;font-size:14px}.ttchk input{width:20px;height:20px}
 .chip.cyc{color:#e85d75}
 </style>
-  <script type="module" crossorigin src="/assets/index-DKca0N1a.js"></script>
+  <script type="module" crossorigin src="/assets/index-BUOMsZmJ.js"></script>
   <link rel="modulepreload" crossorigin href="/assets/browser-BUJbjPER.js">
-  <link rel="stylesheet" crossorigin href="/assets/index-DLE1Q17N.css">
+  <link rel="stylesheet" crossorigin href="/assets/index-B7xY6V_U.css">
 <link rel="manifest" href="/manifest.webmanifest"></head>
 <body>
 <style>
@@ -195,7 +195,7 @@ body.al-on>*:not(#appLock){visibility:hidden!important}.alcard{width:min(360px,1
 </style>
 <div id="app">
 <aside id="side" aria-label="Điều hướng chính">
- <div class="brand">esjusto0ori 3.0<small>Giai đoạn 1E (phần miễn phí) · chưa đồng bộ</small></div>
+ <div class="brand">esjusto0ori<small id="brandSub">Chỉ lưu trên máy này</small></div>
  <div id="sidenav"></div>
 </aside>
 <main id="main">
@@ -436,6 +436,75 @@ body[data-route=books] #view,body[data-route=creative] #view{zoom:1}
 
 .catpick{display:flex;flex-wrap:wrap;gap:6px}.catchip{min-height:38px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:var(--solid);color:var(--ink);font-size:14px}.catchip[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:light-dark(#fff,#16131f);font-weight:600}.catchip.add{border-style:dashed;color:var(--sub)}
 </style>
+<style>
+/* ===== Phong cách "Pastel hoạt hình" (mặc định từ 26/12/2026). Kiểu cũ: Cài đặt → Giao diện → Kiểu: Kính mờ ===== */
+:root[data-style=toon]{
+--ol:light-dark(#3A2E4F,#0D0A15);--solid:light-dark(#FFFFFF,#2A2338);--glass:var(--solid);--blur:0px;
+--ink:light-dark(#2E2440,#F5F0FF);--sub:light-dark(#6E6284,#BDB2D3);--line:light-dark(rgba(58,46,79,.16),rgba(245,240,255,.14));
+--t1:light-dark(#FFE3EE,#3B2538);--t2:light-dark(#DCF5E8,#1F362E);--t3:light-dark(#FFF2C4,#3A3320);--t4:light-dark(#DDEEFF,#1F2D3E);--t5:light-dark(#EEE4FF,#2D2544);
+--candy:#FF9EC2;--candy2:#FFD86B;--sh:0 4px 0 var(--ol);--sh2:0 3px 0 var(--ol)}
+:root[data-style=toon] body{background-color:var(--bg);
+background-image:radial-gradient(circle at 12% 8%,light-dark(rgba(255,158,194,.30),rgba(255,158,194,.10)) 0 9vmax,transparent 9.1vmax),radial-gradient(circle at 92% 14%,light-dark(rgba(255,216,107,.32),rgba(255,216,107,.08)) 0 7vmax,transparent 7.1vmax),radial-gradient(circle at 86% 88%,light-dark(rgba(143,224,191,.32),rgba(143,224,191,.08)) 0 10vmax,transparent 10.1vmax),radial-gradient(circle at 6% 80%,light-dark(rgba(142,197,245,.30),rgba(142,197,245,.08)) 0 8vmax,transparent 8.1vmax),radial-gradient(light-dark(rgba(58,46,79,.09),rgba(245,240,255,.06)) 1.4px,transparent 1.6px);
+background-size:auto,auto,auto,auto,22px 22px;background-attachment:fixed}
+:root[data-style=toon] :is(h1,h2,h3,.brand,.hello h2){font-family:Nunito,var(--font);letter-spacing:0}
+/* thẻ */
+:root[data-style=toon] .card{background:var(--solid);border:2px solid var(--ol);border-radius:26px;box-shadow:var(--sh);backdrop-filter:none;-webkit-backdrop-filter:none}
+:root[data-style=toon] .card.tint-1{background:var(--t1)}:root[data-style=toon] .card.tint-2{background:var(--t2)}:root[data-style=toon] .card.tint-3{background:var(--t3)}:root[data-style=toon] .card.tint-4{background:var(--t4)}:root[data-style=toon] .card.tint-5{background:var(--t5)}
+:root[data-style=toon] .card h2{font-size:18px;font-weight:900}
+:root[data-style=toon] .card h2 .ico{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:13px;background:var(--solid);border:2px solid var(--ol);box-shadow:0 2px 0 var(--ol);font-size:19px;line-height:1;flex:none}
+:root:not([data-style=toon]) .ico,:root:not([data-style=toon]) .mascot{display:none}
+:root[data-style=toon] .card h2 .more{background:var(--solid);border:2px solid var(--ol);border-radius:999px;padding:0 12px;min-height:30px;font-weight:800;color:var(--ink);box-shadow:0 2px 0 var(--ol)}
+:root[data-style=toon] .card h2 .more:active{transform:translateY(2px);box-shadow:none}
+:root[data-style=toon] .row{border-bottom:1.5px dashed color-mix(in srgb,var(--ol) 20%,transparent)}:root[data-style=toon] .row:last-child{border-bottom-color:transparent}
+/* nút */
+:root[data-style=toon] :is(.btn,.ib){border:2px solid var(--ol);border-radius:999px;box-shadow:var(--sh2);background:var(--solid);font-weight:800;transition:transform .08s,box-shadow .08s}
+:root[data-style=toon] :is(.btn,.ib):not(:disabled):active{transform:translateY(2px);box-shadow:0 1px 0 var(--ol)}
+:root[data-style=toon] :is(.btn.pri,.ib.pri){background:var(--candy);color:#2E2440}
+:root[data-style=toon] .btn.ghost{background:transparent;box-shadow:none;border-style:dashed}
+:root[data-style=toon] .btn.danger{color:light-dark(#B42318,#FF8A80)}
+:root[data-style=toon] .ib{border-radius:16px}
+:root[data-style=toon] .seg{border:2px solid var(--ol);border-radius:999px;background:var(--solid);padding:3px;box-shadow:var(--sh2)}
+:root[data-style=toon] .seg button{border-radius:999px;font-weight:700}
+:root[data-style=toon] .seg button[aria-pressed=true],:root[data-style=toon] .seg button[aria-selected=true]{background:var(--candy2);color:#2E2440;box-shadow:inset 0 0 0 2px var(--ol);font-weight:900}
+:root[data-style=toon] .tag{border:1.5px solid currentColor;font-weight:800}
+:root[data-style=toon] .tag.sample{border:1.5px dashed var(--sub);font-size:10px;padding:0 6px;font-weight:700;opacity:.8}
+:root[data-style=toon] .chk{border:2px solid var(--ol);border-radius:9px;background:var(--solid)}
+:root[data-style=toon] .chk[aria-checked=true]{background:var(--candy);border-color:var(--ol)}
+:root[data-style=toon] .chk[aria-checked=true]::after{border-color:#2E2440}
+:root[data-style=toon] :is(input[type=text],input[type=url],input[type=password],input[type=date],input[type=time],input[type=number],input[type=search],select,textarea){border:2px solid color-mix(in srgb,var(--ol) 45%,transparent);border-radius:16px;background:var(--solid)}
+:root[data-style=toon] :is(input,select,textarea):focus-visible{outline:3px solid var(--candy);outline-offset:1px;border-color:var(--ol)}
+/* khung app */
+:root[data-style=toon] #side{background:var(--solid);border-right:2px solid var(--ol);backdrop-filter:none}
+:root[data-style=toon] .brand{font-weight:900;font-size:21px}
+:root[data-style=toon] .nav{border-radius:16px;font-weight:600}
+:root[data-style=toon] .nav:hover{background:var(--t5)}
+:root[data-style=toon] .nav[aria-current=page]{background:var(--t1);color:var(--ink);font-weight:900;box-shadow:inset 0 0 0 2px var(--ol)}
+:root[data-style=toon] .nav svg{color:light-dark(#B04A79,#FFA6C9)}
+:root[data-style=toon] #top{background:transparent;border-bottom:0;backdrop-filter:none}
+:root[data-style=toon] #top h1{font-weight:900;font-size:24px}
+:root[data-style=toon] .hello h2{font-weight:900}
+:root[data-style=toon] .hello{align-items:center}
+.mascot{width:64px;height:64px;flex:none;animation:bob 3.2s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-4px) rotate(2deg)}}
+:root[data-style=toon] .day{background:var(--solid);border:2px solid var(--line);border-radius:16px}
+:root[data-style=toon] .day.today{border-color:var(--ol);background:var(--t3);box-shadow:var(--sh2)}
+:root[data-style=toon] dialog{border:2px solid var(--ol);border-radius:28px;box-shadow:0 6px 0 var(--ol),0 30px 80px rgba(0,0,0,.25)}
+:root[data-style=toon] #toast{background:var(--ol);color:#fff;border-radius:18px;font-weight:700;box-shadow:0 4px 0 rgba(0,0,0,.25)}
+:root[data-style=toon] .empty::before{content:"🌱 "}
+:root[data-style=toon] .proto{background:var(--t3);border:2px dashed color-mix(in srgb,var(--ol) 40%,transparent);border-radius:16px;padding:8px 12px}
+@media(max-width:860px){
+ :root[data-style=toon] #bottom{background:var(--solid);border-top:2px solid var(--ol);border-radius:24px 24px 0 0;backdrop-filter:none;box-shadow:0 -4px 0 light-dark(rgba(58,46,79,.06),rgba(0,0,0,.3))}
+ :root[data-style=toon] .bn{font-weight:700;color:var(--sub)}
+ :root[data-style=toon] .bn[aria-current=page]{color:var(--ink);font-weight:900}
+ :root[data-style=toon] .bn[aria-current=page] svg{background:var(--t1);border-radius:12px;padding:3px 12px;box-sizing:content-box;box-shadow:inset 0 0 0 2px var(--ol)}
+ :root[data-style=toon] .bn.plus svg{width:26px;height:26px;padding:9px;border-radius:50%;background:var(--candy);color:#2E2440;border:2px solid var(--ol);box-shadow:0 3px 0 var(--ol);margin-top:-26px;stroke-width:2.6}
+ :root[data-style=toon] .bn.plus{color:var(--ink);font-weight:800}
+ :root[data-style=toon] #top h1{font-size:22px}
+ :root[data-style=toon] .card{border-radius:24px}
+}
+@media (prefers-reduced-motion:reduce){.mascot{animation:none}}
+</style>
+
 <dialog id="dlg"><form id="dlgForm" method="dialog"></form></dialog>
 <div id="toast" role="status" popover="manual"></div>
 <input type="file" id="fileIn" accept=".esjusto,.json,.txt,application/json,text/plain" hidden>
