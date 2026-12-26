@@ -161,7 +161,7 @@ body.al-on>*:not(#appLock){visibility:hidden!important}.alcard{width:min(360px,1
 .ttlist{max-height:46vh;overflow:auto;border:1px solid var(--line);border-radius:12px;margin:8px 0}.ttrow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:8px 10px;border-bottom:1px solid var(--line)}.ttrow:last-child{border-bottom:0}.ttrow input[type=text],.ttrow select{width:auto;min-width:0;flex:1 1 110px;padding:6px 8px;font-size:14px}.ttrow .ttname{flex:2 1 200px;font-weight:600}.ttp{display:inline-flex;align-items:center;gap:4px;font-size:14px}.ttp input{width:56px;padding:6px;font-size:14px}.ttchk input{width:20px;height:20px}
 .chip.cyc{color:#e85d75}
 </style>
-  <script type="module" crossorigin src="/assets/index-BN6gRT1a.js"></script>
+  <script type="module" crossorigin src="/assets/index-CELGmx2E.js"></script>
   <link rel="modulepreload" crossorigin href="/assets/browser-BUJbjPER.js">
   <link rel="stylesheet" crossorigin href="/assets/index-B7xY6V_U.css">
 <link rel="manifest" href="/manifest.webmanifest"></head>
@@ -549,6 +549,11 @@ background-size:auto,auto,auto,auto,22px 22px;background-attachment:fixed}
 :root[data-style=toon] #sidenav .nav:nth-of-type(5n+2) svg{background:var(--t2)}:root[data-style=toon] #sidenav .nav:nth-of-type(5n+3) svg{background:var(--t3)}:root[data-style=toon] #sidenav .nav:nth-of-type(5n+4) svg{background:var(--t4)}:root[data-style=toon] #sidenav .nav:nth-of-type(5n) svg{background:var(--t5)}
 :root[data-style=toon] .card .card{background:var(--solid)}
 @media (prefers-reduced-motion:reduce){.mascot{animation:none}}
+
+/* Nút chương trước/sau nằm trên nền trang sách: lấy màu theo giao diện đọc, không theo giao diện app (tối) */
+#rdScroll .rdnav .btn{background:color-mix(in srgb,currentColor 9%,transparent)!important;color:inherit!important;border:2px solid color-mix(in srgb,currentColor 45%,transparent)!important;box-shadow:none!important;font-weight:700}
+#rdScroll .rdnav .btn:disabled{opacity:.35}
+#rdScroll .rdnav .small{color:inherit;opacity:.7}
 </style>
 
 <dialog id="dlg"><form id="dlgForm" method="dialog"></form></dialog>
